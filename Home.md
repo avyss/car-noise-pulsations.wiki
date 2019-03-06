@@ -4,11 +4,11 @@ Many car drivers have noted that opening a rear window of the car while moving a
 
 While traveling with kids, I've frequently experienced that phenomena firsthand. 
 
-I've encountered a number of alternative explanations of the cause of this noise. Some explanations, while sounding valid per se, couldn’t fit all of the observable characteristics of that phenomena. So, I’ve decided to conduct a set of simple experiments on the subject, with the following objectives in mind.
+There are multiple alternative explanations of the cause of this noise. Some explanations, while sounding valid per se, couldn’t fit all of the observable characteristics of that phenomena. So, I’ve decided to conduct a set of simple experiments on the subject, with the following objectives in mind.
 
 ### The objectives of this Project
 1. Develop simple set of tools for:
-   * Gathering recordings of the pulsating noise in various driving conditions
+   * Recording the pulsating noise in various driving conditions
    * Analyzing the recordings 
    * Obtaining quantitative characteristics of the pulsating noise 
 2. Use the quantitative characteristics to confirm or reject the alternative hypotheses
