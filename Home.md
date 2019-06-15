@@ -17,7 +17,7 @@ So, I’ve decided to create this project with the following objectives in mind.
 2. Record the actual noise in multiple real driving conditions;
 2. Use the quantitative characteristics to evaluate the alternative hypotheses;
 3. Facilitate further discussions and research on the subject;
-4. (Hopefully) develop efficient measures for prevention of the pulsating noise;
+4. (Hopefully) develop efficient measures for prevention of the pulsating noise.
 
 ### The Spoiler :-)
-Currently, the collected data points to the most viable explanation to be the turbulent air flow around the car’s body, and the simplest prevention technique - opening a front window for a few centimeters.
+The collected data strongly favors the hypothesis of turbulent air flow around the car’s body, and the simplest prevention technique - opening a front window for a few centimeters.
