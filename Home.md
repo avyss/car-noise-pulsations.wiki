@@ -7,6 +7,7 @@ While traveling with kids, I've frequently experienced that phenomena firsthand 
 There are multiple explanations on Internet with regard to the cause of this noise. Some of them sound valid, but not all of them can be true simultaneously. Namely, the leading alternative explanations are:
 1. The car with the open window acts as Helmholtz resonator;
 2. There is a turbulent air flow around the car, with eddies periodically forming and entering the open window.
+
 So, I’ve decided to create this project with the following objectives in mind.
 
 ### The objectives of this Project
