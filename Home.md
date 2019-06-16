@@ -1,8 +1,8 @@
 # Pulsating Noise in a Car
 ### Introduction
-Many car drivers have noted that opening a rear window of the car while moving at high speed causes a very strong, pulsating, sometimes annoying and even painful noise to appear in the car’s cabin. 
+Many car drivers have noted that opening a rear window of the car while moving at high speed causes a very strong, pulsating, annoying noise to appear in the car’s cabin. 
 
-While traveling with kids, I've frequently experienced that phenomena firsthand and wondered what exactly is causing it.
+While traveling with kids, I've frequently experienced this phenomena firsthand and wondered what exactly is causing it.
 
 There are multiple explanations on Internet with regarding the cause of this noise. Some of them sound valid, but not all of them can be true simultaneously. Namely, the most frequently mentioned alternative explanations are:
 1. The car with the open window acts like a resonator;
