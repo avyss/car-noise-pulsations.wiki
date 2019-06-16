@@ -4,13 +4,13 @@ Many car drivers have noted that opening a rear window of the car while moving a
 
 While traveling with kids, I've frequently experienced that phenomena firsthand and wondered what exactly is causing it.
 
-There are multiple explanations on Internet with regard to the cause of this noise. Some of them sound valid, but not all of them can be true simultaneously. Namely, the most frequently mentioned alternative explanations are:
+There are multiple explanations on Internet with regarding the cause of this noise. Some of them sound valid, but not all of them can be true simultaneously. Namely, the most frequently mentioned alternative explanations are:
 1. The car with the open window acts like a resonator;
 2. There is a turbulent air flow around the car, with eddies periodically forming and entering the open window.
 
-Both sound viable per se. 
+Both sound viable per se. However, there is a difference between them with regard to what should happen when the car is moving slower or faster. Should the pace of the pulsations be slower or faster too? Or maybe the pace should return the same but just the power should change? 
 
-However, there is a difference: if the car is moving slower or faster - the pace if the pulsations should be slower or faster to? Or maybe the pace should return the same but just their power should change? If the car behaves as a resonator, then the frequency of the pulsations should remain constant, just the intensity should change. If, however, turbulence is involved then the frequency of the pulsations should change as well.
+If the car behaves as a resonator, then the frequency of the pulsations should remain constant, just the intensity should change. If, however, turbulent flow is involved then the frequency of the pulsations should change as well.
 
 So, I’ve decided to create this project with the following objectives in mind.
 
