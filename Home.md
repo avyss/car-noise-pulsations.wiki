@@ -20,5 +20,6 @@ So, I’ve decided to create this project with the following objectives in mind.
 4. (Hopefully) develop efficient measures for prevention of the pulsating noise.
 
 ### The Spoiler :-)
-The collected data strongly favors the hypothesis of turbulent air flow around the car’s body (see the [analysis here](Analysis))
+The collected data strongly favors the hypothesis of turbulent air flow around the car’s body (see the [analysis here](Analysis)).
+
 The simplest prevention technique seems to be opening a front window for a few centimeters.
